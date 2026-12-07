@@ -8,6 +8,8 @@ Supported on Steam 0.1.4.10 through the [current Windows launcher](https://githu
 
 ![High Fell Quarries v7 in Groundwork Simulator](high-fell-quarries-v7.webp)
 
+The [freight yard diesel update](packages/high-fell-quarries-v7.groundwork-simulator-map) adds a station building and pumps at Diesel Point 1. Import it with **Mods → Install from file** and select it for a new save. This build changes the map package checksum, so the launcher opens it in a separate save profile.
+
 ## Credits
 
 - Map design and authoring by Ashley.
