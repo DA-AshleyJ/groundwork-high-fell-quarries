@@ -28,6 +28,12 @@ Select High Fell and the same session mods. In **Your saves → Use existing sav
 
 [Map file with the freight-yard diesel station](packages/high-fell-quarries-v7.groundwork-simulator-map)
 
+## Preview 38 download
+
+[Download High Fell Quarries v7 0.8.0](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-38/high-fell-quarries-v7.groundwork-simulator-map) · [Fleet setup](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-38/Groundwork-Mod-Launcher-Fleet-Setup.exe) · [Release notes and outstanding checks](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/tag/launcher-preview-38)
+
+Package SHA-256 `06fb9bd8baeb524b775e8726b644c3561883b3fc85f4221c7b44cff6d77cc017`
+
 ## Credits
 
 - Map design and authoring by Ashley.
